@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore - L'univers Gaming</title>
+    <link rel="stylesheet" href="a propos.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo"><span class="blue">🎮 GAME</span>STORE</div>
+
+      <nav>
+        <a href="jeux.php">jeux</a>
+        <a href="console.php" >Consoles</a>
+        <a href="accessoires.php" >Accessoires</a>        
+      </nav>
+
+      <div class="nav-actions">
+
+      <form action="recherche.php" method="get">
+        <!--<button class="search-btn" type="submit">--><i class="fa-solid fa-Magnifying-Glass"></i><!--🔎</button>-->
+        <input type="text" name="q" placeholder="Rechercher jeux, consoles..." class="search" />
+      </form>
+        
+        <a href="panier.php" class="icon">🛒</a>
+        
+        <form action="connexion.php" method="post">
+          <button class="login-btn" type="submit" name="connect">Connexion</button>
+        </form>
+        <form action="deconnexion.php" method="post">
+          <button class="login-btn-red" type="submit" name="deconnect">Deconnexion</button>
+        </form>
+        
+      </div>
+    </header>
+
+    <!-- Section principale -->
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">  
+     
+    <h2 class="">À propos de GameZone</h2><br>
+    
+      <div class="about">
+        <p>
+          <strong>GameStore</strong> est une boutique en ligne spécialisée dans la vente de consoles de jeux vidéo, jeux neufs et accessoires de qualité.
+        </p>
+        <p>
+          Depuis notre lancement en 2025, notre mission est simple : proposer les meilleurs produits du gaming à des prix compétitifs, tout en garantissant une expérience client exceptionnelle.
+        </p><br>
+        <ul>
+          <li>🎮 Produits 100% originaux</li>
+          <li>🚚 Livraison rapide partout en Afrique</li>
+          <li>💬 Support client réactif 7j/7</li>
+          <li>🔒 Paiement sécurisé</li>
+        </ul><br>
+        <p>
+          Que vous soyez un joueur occasionnel ou un hardcore gamer, GameZone est là pour vous équiper avec le meilleur du jeu vidéo.
+        </p>
+      </div>
+  
+  
+
+              
+           
+      </div>
+    </section>
+
+     <!-- Footer simple -->
+    <footer>
+      <div class="links">
+        <a href="index.php" class="active">Accueil</a>
+        <a href="panier.php">Voir panier</a>
+        <a href="a propos.html">A propos</a>
+        <a href="auteurs.php">Les auteurs</a>
+      </div>
+      <p>© 2025 GameStore. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

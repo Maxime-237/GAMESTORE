@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+body {
+    background-color: #0c0f1d;
+    color: #fff;
+    font-size: 1.2rem;
+} 
+
+.link{
+    text-align: left;
+    padding: 3% 10%;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+    background: #0c0f1d;
+    border: none;
+    border-radius: 5px;
+    padding: 0.4rem 1.2rem;
+    font-weight: 600;
+}
+a:hover{
+    background: #5558f7ab;
+    color: #1b1e2e;
+    border: none;
+    border-radius: 5px;
+    padding: 0.3rem 1.2rem;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    padding: 0 10%;
+    position: relative;
+    z-index: 2;
+    max-width: 93%;
+    gap: 1.7rem;
+}
+
+.img  img{
+    width: 33vw;
+    height: 70vh;
+    border-radius: 1rem;
+}
+
+.info {
+    top: 0;
+    margin-top: 0%;
+    
+}
+
+.badges{
+    font-size: 1.5rem;
+}
+.discount {
+    position: relative;
+    font-weight: 600;
+    background: #e63946;
+    color: #fff;
+    padding: 3px 8px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+}
+.statut {
+    position: relative;
+    font-weight: 600;
+    background: rgb(134, 255, 47);
+    color: #fff;
+    padding: 3px 8px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+}
+
+h3 {
+    font-size: 2rem;
+    margin: 1.3rem 0;
+    font-weight: bold;
+}
+.tag{
+    background: #1e2b48;
+    border-radius: 8px;
+    padding: 2px 8px;
+    font-size: 0.9rem;
+    
+}
+
+.price {
+    margin-bottom: 0.8rem;
+    padding: 1.2rem 0 0.5rem;
+}
+  
+.price .old {
+    text-decoration: line-through;
+    color: #888;
+    margin-right: 5px;
+}
+  
+.price .new {
+    font-weight: bold;
+    color: #fff;
+    font-size: 1.9rem;
+}
+
+.text-green {
+    color: rgb(134, 255, 47);
+    font-size: 1.2rem;
+    padding: 0 0 1.1rem;
+}
+
+.text {
+    padding: 0 0 1rem;
+    color: #dde;
+}
+
+button {
+    background: #2d8cff;
+    border: none;
+    color: white;
+    width: 90%;
+    padding: 0.8rem;
+    border-radius: 10px;
+    cursor: pointer;
+    
+    transition: 0.3s;
+    font-size: 1.1rem;
+}
+button:hover {
+    background: #1877f2;
+    box-shadow: 4px 4px 10px rgba(200, 200, 200, 0.9);
+}
+button:active {
+    background: #1877f2;
+    transform: translate(-7px);
+}
